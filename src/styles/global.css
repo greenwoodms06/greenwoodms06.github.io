@@ -85,11 +85,23 @@
 .prose :where(img) {
 	border: 1px solid var(--color-rule);
 }
-/* A wide table scrolls inside its own box. Without this a five-column table
-   pushed the whole page sideways on a 390 px phone screen (2026-12-17). */
+/* A table uses the window's width, centred on the reading column, and scrolls
+   inside its own box when even that is too narrow. In the reading column alone a
+   five-column table wrapped every cell to 3-5 lines and pushed the page sideways
+   on a 390 px phone (2026-12-17, the 3D assets cheat sheet). */
 .prose :where(table) {
 	display: block;
 	overflow-x: auto;
+	width: min(72rem, calc(100vw - 2rem));
+	max-width: none;
+	position: relative;
+	left: 50%;
+	transform: translateX(-50%);
+}
+/* A long table folded behind <details>: show that the line opens it. */
+.prose :where(summary) {
+	cursor: pointer;
+	color: var(--color-accent);
 }
 /* Shiki's github-light paints a white block; keep code on the inset tint. */
 .astro-code {

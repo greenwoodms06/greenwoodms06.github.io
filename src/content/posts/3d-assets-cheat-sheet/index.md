@@ -34,6 +34,9 @@ It is a snapshot from 17 December 2026 and I won't keep it updated. Licences wer
 
 "Free" ranges from "do anything" to "free to look at". CC0 means public domain: use it, change it, sell a game with it, no credit needed.
 
+<details>
+<summary>Show the table (16 rows)</summary>
+
 | Site | What's there | Licence | The catch |
 |---|---|---|---|
 | [Poly Haven](https://polyhaven.com/) | 522 models, 876 textures, 1,004 HDRIs (counted from its API) | [CC0](https://polyhaven.com/license) | None. Credit is appreciated, not required. |
@@ -53,6 +56,8 @@ It is a snapshot from 17 December 2026 and I won't keep it updated. Licences wer
 | [NASA 3D resources](https://science.nasa.gov/3d-resources/) | Spacecraft, planets, printable models | Free to use, under [NASA's media guidelines](https://www.nasa.gov/nasa-brand-center/images-and-media/) | No logos, no implied endorsement. |
 | [GrabCAD](https://grabcad.com/library) | Engineering CAD parts | [Private use only](https://help.grabcad.com/article/246-how-can-models-be-used-and-shared) | Commercial use needs the creator's OK. |
 
+</details>
+
 ## Making your own
 
 ### Is the "3D in Python" stuff Blender?
@@ -67,6 +72,9 @@ If it ends up in a render, a game or a sim, use a mesh tool. If it gets made, us
 ### Tools
 
 All free. Requirements are from each project's README.
+
+<details>
+<summary>Show the table (15 rows)</summary>
 
 | Tool | Good for | Needs | Gives you | Licence |
 |---|---|---|---|---|
@@ -86,11 +94,16 @@ All free. Requirements are from each project's README.
 | [TripoSR](https://github.com/VAST-AI-Research/TripoSR) | Fast, rough image-to-3D | GPU; see its README | Mesh | MIT |
 | [SAM 3D Objects](https://github.com/facebookresearch/sam-3d-objects) | Objects picked out of a photo of a scene | GPU; see its README | 3D object | Meta's SAM License |
 
+</details>
+
 The image-to-3D models are good for background props and rough blocking. Their meshes are dense and messy; plan on cleanup in Blender before anything is a hero asset.
 
 ## Textures and materials
 
 For ready-made materials, Poly Haven and ambientCG (above) cover most needs, all CC0. When nothing fits:
+
+<details>
+<summary>Show the table (5 rows)</summary>
 
 | Tool | Good for | Needs | Licence |
 |---|---|---|---|
@@ -99,6 +112,8 @@ For ready-made materials, Poly Haven and ambientCG (above) cover most needs, all
 | [Blender](https://www.blender.org/) | Shader nodes, texture painting, and baking a detailed model's look onto a simple one | As above | GPL |
 | [TextureCraft](https://github.com/storytold/texturecraft) | Painting textures on a model in layers with masks, smart materials and baking; exports presets for common engines | macOS, Windows, Linux, FreeBSD, or a browser | Apache-2.0 |
 | [MaterialCraft](https://github.com/storytold/materialcraft) | Node-based procedural materials, previewed live in 2D and on a 3D model; exports PBR maps | Same | Apache-2.0 |
+
+</details>
 
 ### The ArtCraft Crafting Apps
 
@@ -110,12 +125,20 @@ The catch: they are very new. The repos started in October and November 2026, th
 
 Not 3D, but every game or demo needs them, and the licence traps are the same.
 
+<details>
+<summary>Show the table (4 rows)</summary>
+
 | Site | What's there | Licence | The catch |
 |---|---|---|---|
 | [Kenney](https://kenney.nl/assets/category:Audio) | Packs of UI, impact, sci-fi and RPG sounds, voice-overs, jingles | [CC0](https://kenney.nl/support) | None. |
 | [Sonniss GDC bundles](https://sonniss.com/gameaudiogdc/) | Tens of GB of professional sound effects, a new free bundle each year | Royalty free, commercial use, no credit | For media production only. No AI or machine-learning training. |
 | [Freesound](https://freesound.org/) | Huge community library of recordings and effects | [Per sound](https://freesound.org/help/faq/): CC0, CC BY or CC BY-NC (some old sounds carry a retired fourth licence) | Credit CC BY sounds; skip CC BY-NC for anything commercial. |
 | [OpenGameArt](https://opengameart.org/) | Music and sound effects (and 2D/3D art) for games | Per item | Read each item's licence; some list several. |
+
+</details>
+
+<details>
+<summary>Show the table (7 rows)</summary>
 
 | Tool | Good for | Needs | Licence |
 |---|---|---|---|
@@ -127,12 +150,17 @@ Not 3D, but every game or demo needs them, and the licence traps are the same.
 | [Stable Audio Open 1.0](https://huggingface.co/stabilityai/stable-audio-open-1.0) | Short sound effects and audio from a text prompt, run locally | A Hugging Face account to accept the licence | Stability AI Community License; commercial use goes through [Stability's licence](https://stability.ai/license) |
 | [AudioCraft](https://github.com/facebookresearch/audiocraft) (Meta) | MusicGen and AudioGen: music and effects from text | Python; see its README | Code MIT; model weights CC BY-NC 4.0, so not for commercial work |
 
+</details>
+
 ## AI skills for 3D
 
 Two kinds of add-on help an AI assistant like Claude Code with 3D work.
 
 - A **skill** is a folder of instructions and helper scripts the assistant reads when a task needs it: how to bevel hard surfaces, how to check an export, which Blender calls to avoid. It runs Blender in the background itself.
 - A **connector** (an MCP server) lets the assistant drive a Blender window you have open, so you watch the scene change.
+
+<details>
+<summary>Show the table (7 rows)</summary>
 
 | Name | What it adds | Needs | Licence |
 |---|---|---|---|
@@ -143,6 +171,8 @@ Two kinds of add-on help an AI assistant like Claude Code with 3D work.
 | [sand3d](https://github.com/Sandflow-ai/sand3d) | Not a skill as such: give the assistant its one-file [API guide](https://github.com/Sandflow-ai/sand3d/blob/main/docs/api.md) and it writes short sand3d programs | The sand3d install above | Apache-2.0 |
 | [Crafting Apps](https://getartcraft.com/) (ArtCraft) | Each app's own MCP server: the assistant paints textures, builds materials or mixes sound in the real app | The app, plus its command-line tool | Apache-2.0 |
 | [text-to-cad](https://github.com/earthtojake/text-to-cad) | CAD skills: build123d parts, drawings, stress checks, 3D-print slicing, robot files | Installs a `cad` command and plugins into the agent apps it finds | MIT; sends usage stats by default |
+
+</details>
 
 ### Why bother with a skill?
 
