@@ -85,6 +85,12 @@
 .prose :where(img) {
 	border: 1px solid var(--color-rule);
 }
+/* A wide table scrolls inside its own box. Without this a five-column table
+   pushed the whole page sideways on a 390 px phone screen (2026-12-17). */
+.prose :where(table) {
+	display: block;
+	overflow-x: auto;
+}
 /* Shiki's github-light paints a white block; keep code on the inset tint. */
 .astro-code {
 	background-color: var(--color-inset) !important;

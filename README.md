@@ -7,7 +7,7 @@ graphics, 3D printing, and code. A project showcase with a writing stream hangin
 
 ## Stack
 
-- **[Astro 6](https://astro.build)** + TypeScript — static site, content collections
+- **[Astro 7](https://astro.build)** + TypeScript — static site, content collections
 - **[Tailwind CSS 4](https://tailwindcss.com)** (via `@tailwindcss/vite`) + `@tailwindcss/typography`
 - **MDX**, **RSS**, and **sitemap** via the official Astro integrations
 - **Shiki** syntax highlighting (light only — the site has one theme, decided 2026-09-02)
